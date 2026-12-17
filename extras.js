@@ -1,7 +1,7 @@
 (function () {
   var EMAIL = 'paulandreiangeles@gmail.com';
   var PHONE = '09083794199';
-  var MASCOT_SRC = 'Goofy%20Code%20pixel%20mascot.png';
+  var MASCOT_SRC = 'mascot.png';
 
   var css = document.createElement('style');
   css.textContent = `
