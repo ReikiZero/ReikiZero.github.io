@@ -1,6 +1,7 @@
 (function () {
   var EMAIL = 'paulandreiangeles@gmail.com';
   var PHONE = '09083794199';
+  var MASCOT_SRC = 'Pixel%20Green%20Gamer%20Artist%20Mascot.png';
 
   var css = document.createElement('style');
   css.textContent = `
@@ -8,10 +9,14 @@
   nav{position:sticky;top:10px;z-index:50;align-items:center;padding:8px 24px;border-radius:40px;background:rgba(23,26,46,.92);border:1px solid rgba(255,255,255,.14)}
   .nav-link{padding:0 10px;border-radius:30px}
   .nav-link.active{background:rgba(255,79,139,.25)}
-  #loader{position:fixed;inset:0;z-index:100;background:#1b1b22;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:Outfit,sans-serif;transition:opacity .5s}
-  #loader b{font:700 72px Syne,sans-serif}
+  #loader{position:fixed;inset:0;z-index:100;background:#1b1b22;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;font-family:Outfit,sans-serif;transition:opacity .5s}
+  #loader .loader-mascot{width:112px;height:112px;object-fit:contain;border-radius:20px;background:#fff;padding:6px;box-sizing:border-box;image-rendering:pixelated;image-rendering:crisp-edges;animation:mascotBob 1.2s ease-in-out infinite}
+  #loader p{margin:0}
+  #loader b{font:700 72px Syne,sans-serif;line-height:1}
   #loader div{width:240px;height:5px;background:#333}
   #loader i{display:block;height:100%;width:0;background:#ff4f8b}
+  @keyframes mascotBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+  @media(prefers-reduced-motion:reduce){#loader .loader-mascot{animation:none}}
   .cbox{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:32px;background:rgba(23,26,46,.92);border-radius:20px;padding:32px}
   .row{display:flex;justify-content:space-between;align-items:center;gap:8px;border-top:1px solid #3a3d55;padding:12px 0;overflow-wrap:anywhere}
   .cbox input,.cbox textarea{width:100%;box-sizing:border-box;margin:4px 0 12px;padding:12px;border-radius:12px;border:1px solid #555a75;background:#22263d;color:#fff;font:inherit}
@@ -24,7 +29,7 @@
   // 1. Loading screen
   var load = document.createElement('div');
   load.id = 'loader';
-  load.innerHTML = '<p>LOADING GOOFY CODE</p><b>0%</b><div><i></i></div>';
+  load.innerHTML = `<img src="${MASCOT_SRC}" alt="Goofy Code pixel mascot" class="loader-mascot"><p>LOADING GOOFY CODE</p><b>0%</b><div><i></i></div>`;
   document.body.appendChild(load);
   var n = 0;
   var timer = setInterval(function () {
