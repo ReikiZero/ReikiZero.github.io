@@ -1,7 +1,7 @@
 (function () {
   var EMAIL = 'paulandreiangeles@gmail.com';
   var PHONE = '09083794199';
-  var MASCOT_SRC = 'mascot.png';
+  var MASCOT_SRC = 'Pixel%20Green%20Gamer%20Artist%20Mascot.png';
 
   var css = document.createElement('style');
   css.textContent = `
@@ -9,8 +9,8 @@
   nav{position:sticky;top:10px;z-index:50;align-items:center;padding:8px 24px;border-radius:40px;background:rgba(23,26,46,.92);border:1px solid rgba(255,255,255,.14)}
   .nav-link{padding:0 10px;border-radius:30px}
   .nav-link.active{background:rgba(255,79,139,.25)}
-  #loader{position:fixed;inset:0;z-index:100;background:#1b1b22;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;font-family:Outfit,sans-serif;transition:opacity .5s}
-  #loader .loader-mascot{width:112px;height:112px;object-fit:contain;image-rendering:pixelated;image-rendering:crisp-edges;animation:mascotBob 1.2s ease-in-out infinite}
+  #loader{position:fixed;inset:0;z-index:100;background:#1b1b22;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;font-family:Outfit,sans-serif;transition:opacity .5s}
+  #loader .loader-mascot{width:180px;height:180px;object-fit:contain;image-rendering:pixelated;image-rendering:crisp-edges;animation:mascotBob 1.2s ease-in-out infinite}
   #loader p{margin:0}
   #loader b{font:700 72px Syne,sans-serif;line-height:1}
   #loader div{width:240px;height:5px;background:#333}
