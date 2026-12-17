@@ -10,13 +10,13 @@
   .nav-link{padding:0 10px;border-radius:30px}
   .nav-link.active{background:rgba(255,79,139,.25)}
   #loader{position:fixed;inset:0;z-index:100;background:#1b1b22;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;font-family:Outfit,sans-serif;transition:opacity .5s}
-  #loader .loader-mascot{width:180px;height:180px;object-fit:contain;image-rendering:pixelated;image-rendering:crisp-edges;animation:mascotBob 1.2s ease-in-out infinite}
+  #loader .loader-mascot,#loader img{width:190px;height:190px;object-fit:contain;background:transparent !important;padding:0 !important;border-radius:0 !important;border:0 !important;box-shadow:none !important;image-rendering:pixelated;image-rendering:crisp-edges;animation:mascotBob 1.2s ease-in-out infinite}
   #loader p{margin:0}
   #loader b{font:700 72px Syne,sans-serif;line-height:1}
   #loader div{width:240px;height:5px;background:#333}
   #loader i{display:block;height:100%;width:0;background:#ff4f8b}
   @keyframes mascotBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
-  @media(prefers-reduced-motion:reduce){#loader .loader-mascot{animation:none}}
+  @media(prefers-reduced-motion:reduce){#loader .loader-mascot,#loader img{animation:none}}
   .cbox{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:32px;background:rgba(23,26,46,.92);border-radius:20px;padding:32px}
   .row{display:flex;justify-content:space-between;align-items:center;gap:8px;border-top:1px solid #3a3d55;padding:12px 0;overflow-wrap:anywhere}
   .cbox input,.cbox textarea{width:100%;box-sizing:border-box;margin:4px 0 12px;padding:12px;border-radius:12px;border:1px solid #555a75;background:#22263d;color:#fff;font:inherit}
