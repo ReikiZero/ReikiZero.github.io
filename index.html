@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rei_Art Gallery</title>
+<link rel="icon" type="image/png" href="mascot.png">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700&family=Outfit:wght@400;600&display=swap" rel="stylesheet">
+<style>
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:linear-gradient(135deg,#1b1b22 08%,#df1798 45%,#890cd0 65%);
+  background-attachment:fixed;
+}
+a{color:#fff;text-decoration:none}
+a:hover{color:#ff8fb1}
+.cta-mascot-wrap{
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:16px;
+}
+.mascot-pixel{
+  image-rendering:pixelated;
+  image-rendering:crisp-edges;
+}
+.mascot-cta{
+  width:204px;
+  height:204px;
+  object-fit:contain;
+  transition:transform .2s ease;
+}
+.mascot-cta:hover{
+  transform:translateY(-3px) scale(1.05);
+}
+.nav-link{min-height:44px;color:#fff;display:inline-flex;align-items:center;padding:0 10px;border-radius:30px}
+.thumb{height:200px;border-radius:12px;margin-bottom:14px;display:flex;align-items:center;justify-content:center;color:#fff;font:700 15px Syne,sans-serif;overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:3px 12px;border-radius:20px;background:#ffc51f;color:#1b1b22}
+.inq{cursor:pointer;font:inherit;color:#fff;background:none;border:1px solid #ff8fb1;padding:10px 20px;margin-top:12px}
+@media(max-width:600px){h1{font-size:56px!important}}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .mascot-cta{transition:none}
+}
+</style>
+</head>
+<body>
+<div style="background:transparent;color:#ffffff;font:17px/1.6 Outfit,sans-serif;padding:32px;min-height:760px;box-sizing:border-box">
+<div style="max-width:1160px;margin:auto">
+<nav style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px"><b style="font:700 24px Syne,sans-serif">Rei_Art Gallery</b><span style="display:flex;gap:24px;flex-wrap:wrap"><a class="nav-link" href="#gc-Home">Home</a><a class="nav-link" href="#gc-Gallery">Gallery</a><a class="nav-link" href="#gc-Coaching">Coaching</a><a class="nav-link" href="#gc-Contact">Contact</a></span></nav>
+<div id="gc-Home">
+<div style="display:flex;flex-wrap:wrap;gap:48px;align-items:center;padding:72px 0">
+<div style="flex:1;min-width:300px">
+<p style="margin:0;font-size:22px;color:#ffd6e4">Original art and hands-on coaching</p>
+<h1 style="margin:0 0 20px;font:700 88px/1 Syne,sans-serif;letter-spacing:6px;border-bottom:8px solid #ff4f8b;padding-bottom:20px">CREATE</h1>
+<p style="margin:0 0 32px;max-width:460px;color:#f3e8ee">Browse my art gallery and take a piece home. You can buy it, bid for it in an auction, or pay its listed price. I also coach elementary pupils one on one for poster-making contests.</p>
+<div class="cta-mascot-wrap">
+<a href="#gc-Gallery" style="background:rgba(23,26,46,0.75);color:#ffffff;border:1px solid #ff8fb1;padding:14px 36px;display:inline-block">See the gallery</a>
+<img src="mascot.png" alt="Pixel mascot" class="mascot-pixel mascot-cta">
+</div></div>
+<svg viewBox="0 0 440 340" style="flex:1;min-width:300px;max-width:520px" role="img" aria-label="Framed artwork"><circle cx="260" cy="170" r="160" fill="#ff4f8b" opacity="0.22"/><rect x="90" y="30" width="260" height="280" rx="10" fill="rgba(23,26,46,0.88)" stroke="#ff8fb1" stroke-width="3"/><rect x="115" y="55" width="210" height="230" rx="4" fill="#ffc51f"/><circle cx="190" cy="130" r="40" fill="#ff4f8b"/><path d="M115 285l80-90 60 60 30-35 40 65z" fill="#3d52ff"/></svg>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:12px"><div style="flex:1;min-width:220px;background:rgba(23,26,46,0.82);border:1px solid rgba(255,255,255,0.12);padding:24px"><h3 style="margin:0 0 6px;font-size:17px">Art gallery</h3><p style="margin:0;color:#e2d4dc;font-size:15px">Original pieces you can buy, bid on, or take at the listed price.</p></div><div style="flex:1;min-width:220px;background:rgba(23,26,46,0.82);border:1px solid rgba(255,255,255,0.12);padding:24px"><h3 style="margin:0 0 6px;font-size:17px">Poster coaching</h3><p style="margin:0;color:#e2d4dc;font-size:15px">Hands-on 1-on-1 contest preparation for elementary pupils only.</p></div></div>
+</div>
+<div id="gc-Gallery" style="min-height:80vh;box-sizing:border-box;padding:56px 0"><h2 style="margin:0 0 28px;font:700 44px Syne,sans-serif">Art gallery</h2><p style="max-width:640px;margin:-12px 0 28px;color:#f3e8ee">Every piece is marked <b>Buy now</b>, <b>Auction</b> or <b>As-is price</b>. Tap Inquire and I’ll reply about payment and pickup or delivery.</p><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px"><div style="background:rgba(23,26,46,0.84);border-top:3px solid #ff4f8b;padding:28px"><div class="thumb" style="background:linear-gradient(135deg,#ff9a3c,#ff4f8b)">Sunrise Market</div><span class="tag">Buy now</span><h3 style="margin:10px 0 4px">Sunrise Market</h3><p style="margin:0;color:#e2d4dc">₱3,500</p><button type="button" class="inq" data-title="Sunrise Market" data-mode="Buy now">Inquire about this piece</button></div><div style="background:rgba(23,26,46,0.84);border-top:3px solid #ff4f8b;padding:28px"><div class="thumb" style="background:linear-gradient(135deg,#3d52ff,#8ea0ff)">Blue Season</div><span class="tag">Auction</span><h3 style="margin:10px 0 4px">Blue Season</h3><p style="margin:0;color:#e2d4dc">Starting bid ₱5,000</p><button type="button" class="inq" data-title="Blue Season" data-mode="Auction">Inquire about this piece</button></div><div style="background:rgba(23,26,46,0.84);border-top:3px solid #ff4f8b;padding:28px"><div class="thumb" style="background:linear-gradient(135deg,#27c96b,#1b6e4a)">Green Spirit</div><span class="tag">As-is price</span><h3 style="margin:10px 0 4px">Green Spirit</h3><p style="margin:0;color:#e2d4dc">₱2,800</p><button type="button" class="inq" data-title="Green Spirit" data-mode="Fixed price">Inquire about this piece</button></div><div style="background:rgba(23,26,46,0.84);border-top:3px solid #ff4f8b;padding:28px"><div class="thumb" style="background:linear-gradient(135deg,#890cd0,#1b1b22)">Night Poster Study</div><span class="tag">Buy now</span><h3 style="margin:10px 0 4px">Night Poster Study</h3><p style="margin:0;color:#e2d4dc">₱4,200</p><button type="button" class="inq" data-title="Night Poster Study" data-mode="Buy now">Inquire about this piece</button></div><div style="background:rgba(23,26,46,0.84);border-top:3px solid #ff4f8b;padding:28px"><div class="thumb" style="background:linear-gradient(135deg,#ffc51f,#ff4f8b)">Paint and Play</div><span class="tag">Auction</span><h3 style="margin:10px 0 4px">Paint and Play</h3><p style="margin:0;color:#e2d4dc">Starting bid ₱3,000</p><button type="button" class="inq" data-title="Paint and Play" data-mode="Auction">Inquire about this piece</button></div><div style="background:rgba(23,26,46,0.84);border-top:3px solid #ff4f8b;padding:28px"><div class="thumb" style="background:linear-gradient(135deg,#8ea0ff,#df1798)">Little Town</div><span class="tag">As-is price</span><h3 style="margin:10px 0 4px">Little Town</h3><p style="margin:0;color:#e2d4dc">₱1,900</p><button type="button" class="inq" data-title="Little Town" data-mode="Fixed price">Inquire about this piece</button></div></div></div>
+<div id="gc-Coaching" style="min-height:80vh;box-sizing:border-box;padding:56px 0"><h2 style="margin:0 0 28px;font:700 44px Syne,sans-serif">Poster coaching</h2><p style="max-width:720px;margin:-12px 0 28px;color:#f3e8ee">One-on-one coaching for elementary pupils who want to compete seriously. I guide them to finish a strong piece within the contest time limit and with the materials they have. I also teach them how to be creative and bring the ideas inside them to life.</p><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px"><div style="background:rgba(23,26,46,0.84);border-top:3px solid #ff4f8b;padding:28px"><h3 style="margin:0 0 8px">1. Understand the theme</h3><p style="margin:0;color:#e2d4dc">Read the contest theme together and turn it into one clear idea.</p></div><div style="background:rgba(23,26,46,0.84);border-top:3px solid #ff4f8b;padding:28px"><h3 style="margin:0 0 8px">2. Plan the time</h3><p style="margin:0;color:#e2d4dc">Split the contest hours into sketching, outlining, coloring and finishing.</p></div><div style="background:rgba(23,26,46,0.84);border-top:3px solid #ff4f8b;padding:28px"><h3 style="margin:0 0 8px">3. Plan the resources</h3><p style="margin:0;color:#e2d4dc">Choose materials that fit the contest rules and the time you have.</p></div><div style="background:rgba(23,26,46,0.84);border-top:3px solid #ff4f8b;padding:28px"><h3 style="margin:0 0 8px">4. Build the piece</h3><p style="margin:0;color:#e2d4dc">Work step by step on composition, lettering and color.</p></div><div style="background:rgba(23,26,46,0.84);border-top:3px solid #ff4f8b;padding:28px"><h3 style="margin:0 0 8px">5. Take it further</h3><p style="margin:0;color:#e2d4dc">Add the details that lift a finished poster to the next level.</p></div></div></div>
+<div id="gc-Contact" style="min-height:80vh;box-sizing:border-box;padding:56px 0"></div>
+</div></div>
+<script src="extras.js"></script>
+</body>
+</html>
